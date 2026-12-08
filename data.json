@@ -414,7 +414,7 @@
     {
       "repo": "DFE-Digital/schools-experience",
       "serviceName": "Get school experience",
-      "govukversion": "6.5.1"
+      "govukversion": "6.6.0"
     },
     {
       "repo": "ministryofjustice/money-to-prisoners-send-money",
@@ -586,7 +586,8 @@
     {
       "repo": "ministryofjustice/help-with-prison-visits-external",
       "serviceName": "Get help with the cost of prison visits",
-      "govukversion": "6.6.0"
+      "govukversion": "6.6.0",
+      "skip": "maybe"
     },
     {
       "repo": "ministryofjustice/prison-visits-public",

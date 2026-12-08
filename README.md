@@ -17,6 +17,7 @@ The following table shows the current version of [GOV.UK Frontend](https://githu
 | [Get help buying for schools](https://github.com/DFE-Digital/buy-for-your-school/) | ^6.6.0 | ![Old crown](assets/old-crown.svg) |
 | [Get help paying court and tribunal fees](https://github.com/ministryofjustice/hwf-publicapp/) | ^6.6.0 | ![Old crown](assets/old-crown.svg) |
 | [Get help with the cost of prison visits](https://github.com/ministryofjustice/help-with-prison-visits-external/) | 6.6.0 | ![Old crown](assets/old-crown.svg) |
+| [Get school experience](https://github.com/DFE-Digital/schools-experience/) | 6.6.0 | ![Old crown](assets/old-crown.svg) |
 | [Publish teacher training courses](https://github.com/DFE-Digital/publish-teacher-training/) | ^6.6.0 | ![Old crown](assets/old-crown.svg) |
 | [Register for a National Professional Qualification](https://github.com/DFE-Digital/npq-registration/) | ^6.6 | ![Old crown](assets/old-crown.svg) |
 | [Register trainee teachers](https://github.com/DFE-Digital/register-trainee-teachers/) | ^6.6.0 | ![Old crown](assets/old-crown.svg) |
@@ -25,7 +26,6 @@ The following table shows the current version of [GOV.UK Frontend](https://githu
 | [Visit someone in prison – Public-facing booking service](https://github.com/ministryofjustice/hmpps-book-a-prison-visit-ui/) | ^6.6.0 | ![Old crown](assets/old-crown.svg) |
 | [GOV.UK Pay](https://github.com/alphagov/pay-frontend/) | ^6.5.1 | ![Old crown](assets/old-crown.svg) |
 | [Get a rod fishing licence](https://github.com/DEFRA/rod-licensing/tree/main/packages/gafl-webapp-service/) | 6.5.1 | ![Old crown](assets/old-crown.svg) |
-| [Get school experience](https://github.com/DFE-Digital/schools-experience/) | 6.5.1 | ![Old crown](assets/old-crown.svg) |
 | [Send legal mail to prisons](https://github.com/ministryofjustice/send-legal-mail-to-prisons/) | ^6.5.1 | ![Old crown](assets/old-crown.svg) |
 | [Access your teaching qualifications](https://github.com/DFE-Digital/access-your-teaching-qualifications/) | ^6.4.0 | ![Old crown](assets/old-crown.svg) |
 | [Apply for a divorce](https://github.com/hmcts/nfdiv-frontend/) | 6.4.0 | ![Old crown](assets/old-crown.svg) |
