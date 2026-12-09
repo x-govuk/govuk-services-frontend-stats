@@ -586,7 +586,8 @@
     {
       "repo": "ministryofjustice/help-with-prison-visits-external",
       "serviceName": "Get help with the cost of prison visits",
-      "govukversion": "6.6.0"
+      "govukversion": "6.6.0",
+      "skip": "maybe"
     },
     {
       "repo": "ministryofjustice/prison-visits-public",
@@ -602,7 +603,8 @@
     {
       "repo": "ministryofjustice/send-legal-mail-to-prisons",
       "serviceName": "Send legal mail to prisons",
-      "govukversion": "^6.5.1"
+      "govukversion": "^6.5.1",
+      "skip": "maybe"
     },
     {
       "repo": "DFE-Digital/support-for-early-career-teachers",
@@ -618,13 +620,15 @@
       "repo": "ministryofjustice/book-a-prison-visit-staff-ui",
       "serviceName": "Visit someone in prison",
       "name": "Staff-facing manage service",
-      "govukversion": "^6.6.0"
+      "govukversion": "^6.6.0",
+      "skip": "maybe"
     },
     {
       "repo": "ministryofjustice/hmpps-book-a-prison-visit-ui",
       "serviceName": "Visit someone in prison",
       "name": "Public-facing booking service",
-      "govukversion": "^6.6.0"
+      "govukversion": "^6.6.0",
+      "skip": "maybe"
     },
     {
       "repo": "alphagov/platforms-product-page",
