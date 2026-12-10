@@ -76,7 +76,8 @@
     {
       "repo": "ministryofjustice/cla_public",
       "serviceName": "Check if you can get legal aid",
-      "govukversion": "^4.8.0"
+      "govukversion": "^4.8.0",
+      "skip": "maybe"
     },
     {
       "repo": "UKGovernmentBEIS/payment-practices-reporting",
