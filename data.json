@@ -167,7 +167,8 @@
       "repo": "cabinetoffice/gap-find-apply-web",
       "packageLocation": "packages/applicant/",
       "serviceName": "Find a grant",
-      "govukversion": "^4.8"
+      "govukversion": "^4.8",
+      "skip": "maybe"
     },
     {
       "repo": "ministryofjustice/fala",
