@@ -23,7 +23,7 @@
     "@x-govuk/govuk-eleventy-plugin": "^9.0.1"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=24"
   },
   "type": "module"
 }
