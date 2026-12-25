@@ -401,7 +401,7 @@
     {
       "repo": "UKGovernmentBEIS/beis-report-official-development-assistance",
       "serviceName": "Report your Official Development Assistance",
-      "govukversion": "^5.11.0"
+      "govukversion": "^6.6.0"
     },
     {
       "repo": "UKHomeOffice/rotm",
